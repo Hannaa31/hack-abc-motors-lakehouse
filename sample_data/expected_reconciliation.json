@@ -1,0 +1,6 @@
+{
+  "_comment": "Expected Gold change counts transcribed from README_Day2.txt / README_Day3.txt (Day 1 = initial load of 18 completed orders and 13 invoice lines).",
+  "batch_20261215_001": {"fact_production": {"inserted": 18, "updated": 0, "deleted": 0}, "fact_sales": {"inserted": 13, "updated": 0, "deleted": 0}},
+  "batch_20261216_001": {"fact_production": {"inserted": 2, "updated": 1, "deleted": 0}, "fact_sales": {"inserted": 2, "updated": 1, "deleted": 1}},
+  "batch_20261217_001": {"fact_production": {"inserted": 0, "updated": 2, "deleted": 1}, "fact_sales": {"inserted": 2, "updated": 1, "deleted": 1}}
+}

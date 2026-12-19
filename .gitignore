@@ -1,0 +1,27 @@
+# generated data (keep the empty layer folders via .gitkeep)
+bronze/*
+silver/*
+gold/*
+quarantine/*
+audit/*
+artifacts/glue/*
+!bronze/.gitkeep
+!silver/.gitkeep
+!gold/.gitkeep
+!quarantine/.gitkeep
+!audit/.gitkeep
+!artifacts/glue/.gitkeep
+# keep the profiling output that documents the dataset
+!audit/data_profile.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+spark-warehouse/
+metastore_db/
+derby.log
+# never commit secrets
+.env
+*.pem
+*credentials*

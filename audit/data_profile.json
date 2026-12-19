@@ -1,0 +1,1012 @@
+{
+  "files": [
+    {
+      "batch": "batch_20261215_001",
+      "file": "calendar.csv",
+      "rows": 75,
+      "columns": {
+        "date_key": {
+          "nulls": 0,
+          "distinct": 75,
+          "sample": [
+            "20261001",
+            "20261002",
+            "20261003"
+          ]
+        },
+        "full_date": {
+          "nulls": 0,
+          "distinct": 75,
+          "sample": [
+            "2026-10-01",
+            "2026-10-02",
+            "2026-10-03"
+          ]
+        },
+        "day": {
+          "nulls": 0,
+          "distinct": 31,
+          "sample": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "month": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        "quarter": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "4"
+          ]
+        },
+        "year": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "2026"
+          ]
+        },
+        "week": {
+          "nulls": 0,
+          "distinct": 12,
+          "sample": [
+            "40",
+            "41",
+            "42"
+          ]
+        },
+        "day_name": {
+          "nulls": 0,
+          "distinct": 7,
+          "sample": [
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261215_001",
+      "file": "dealer_master.csv",
+      "rows": 3,
+      "columns": {
+        "dealer_code": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "DL01",
+            "DL02",
+            "DL03"
+          ]
+        },
+        "dealer_name": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "Metro Auto Chennai",
+            "Western Motors Pune",
+            "Capital Cars Delhi"
+          ]
+        },
+        "region": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "South",
+            "West",
+            "North"
+          ]
+        },
+        "city": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "Chennai",
+            "Pune",
+            "New Delhi"
+          ]
+        },
+        "state": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "Tamil Nadu",
+            "Maharashtra",
+            "Delhi"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261215_001",
+      "file": "dealer_sales.csv",
+      "rows": 13,
+      "columns": {
+        "invoice_id": {
+          "nulls": 0,
+          "distinct": 13,
+          "sample": [
+            "INV00001",
+            "INV00002",
+            "INV00003"
+          ]
+        },
+        "invoice_line_no": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "1"
+          ]
+        },
+        "vin": {
+          "nulls": 0,
+          "distinct": 13,
+          "sample": [
+            "SYNTHCAR000000001",
+            "SYNTHCAR000000002",
+            "SYNTHCAR000000003"
+          ]
+        },
+        "dealer_code": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "DL02",
+            "DL03",
+            "DL01"
+          ]
+        },
+        "invoice_date": {
+          "nulls": 0,
+          "distinct": 8,
+          "sample": [
+            "2026-10-09",
+            "2026-10-11",
+            "2026-10-14"
+          ]
+        },
+        "quantity": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "1"
+          ]
+        },
+        "gross_sales_amount": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "1350000",
+            "1600000",
+            "1850000"
+          ]
+        },
+        "discount_amount": {
+          "nulls": 0,
+          "distinct": 12,
+          "sample": [
+            "40500.0",
+            "64000.0",
+            "37000.0"
+          ]
+        },
+        "net_sales_amount": {
+          "nulls": 0,
+          "distinct": 12,
+          "sample": [
+            "1309500.0",
+            "1536000.0",
+            "1813000.0"
+          ]
+        },
+        "currency": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "INR"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261215_001",
+      "file": "model_catalog.csv",
+      "rows": 4,
+      "columns": {
+        "model_code": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "SED01",
+            "SUV02",
+            "EV003"
+          ]
+        },
+        "model_name": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "Aster",
+            "Terra",
+            "Volt"
+          ]
+        },
+        "body_type": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "Sedan",
+            "SUV",
+            "Hatchback"
+          ]
+        },
+        "engine_type": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "1.5L I4",
+            "2.0L I4",
+            "Electric Motor"
+          ]
+        },
+        "fuel_type": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "Petrol",
+            "Diesel",
+            "Electric"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261215_001",
+      "file": "plant_master.csv",
+      "rows": 2,
+      "columns": {
+        "plant_code": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "PL01",
+            "PL02"
+          ]
+        },
+        "plant_name": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "Chennai Assembly",
+            "Pune Assembly"
+          ]
+        },
+        "city": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "Chennai",
+            "Pune"
+          ]
+        },
+        "state": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "Tamil Nadu",
+            "Maharashtra"
+          ]
+        },
+        "country": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "India"
+          ]
+        },
+        "daily_capacity_units": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "250",
+            "220"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261215_001",
+      "file": "production_orders_cdc.csv",
+      "rows": 20,
+      "columns": {
+        "production_order_id": {
+          "nulls": 0,
+          "distinct": 20,
+          "sample": [
+            "PO00001",
+            "PO00002",
+            "PO00003"
+          ]
+        },
+        "vin": {
+          "nulls": 0,
+          "distinct": 20,
+          "sample": [
+            "SYNTHCAR000000001",
+            "SYNTHCAR000000002",
+            "SYNTHCAR000000003"
+          ]
+        },
+        "plant_code": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "PL02",
+            "PL01"
+          ]
+        },
+        "planned_start": {
+          "nulls": 0,
+          "distinct": 20,
+          "sample": [
+            "2026-10-01T08:00:00",
+            "2026-10-02T08:00:00",
+            "2026-10-03T08:00:00"
+          ]
+        },
+        "planned_completion": {
+          "nulls": 0,
+          "distinct": 20,
+          "sample": [
+            "2026-10-03T17:00:00",
+            "2026-10-04T17:00:00",
+            "2026-10-05T17:00:00"
+          ]
+        },
+        "actual_start": {
+          "nulls": 0,
+          "distinct": 20,
+          "sample": [
+            "2026-10-01T09:00:00",
+            "2026-10-02T09:00:00",
+            "2026-10-03T09:00:00"
+          ]
+        },
+        "actual_completion": {
+          "nulls": 2,
+          "distinct": 13,
+          "sample": [
+            "2026-10-03T16:00:00",
+            "2026-10-04T16:00:00",
+            "2026-10-06T16:00:00"
+          ]
+        },
+        "status": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "Completed",
+            "In Progress"
+          ]
+        },
+        "units_produced": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "1",
+            "0"
+          ]
+        },
+        "standard_hours": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "16"
+          ]
+        },
+        "actual_hours": {
+          "nulls": 2,
+          "distinct": 5,
+          "sample": [
+            "15.3",
+            "16.6",
+            "17.9"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261215_001",
+      "file": "vehicle_master.csv",
+      "rows": 20,
+      "columns": {
+        "vin": {
+          "nulls": 0,
+          "distinct": 20,
+          "sample": [
+            "SYNTHCAR000000001",
+            "SYNTHCAR000000002",
+            "SYNTHCAR000000003"
+          ]
+        },
+        "model_code": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "SED01",
+            "SUV02",
+            "EV003"
+          ]
+        },
+        "variant": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "Plus",
+            "Premium",
+            "Base"
+          ]
+        },
+        "engine_type": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "1.5L I4",
+            "2.0L I4",
+            "Electric Motor"
+          ]
+        },
+        "fuel_type": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "Petrol",
+            "Diesel",
+            "Electric"
+          ]
+        },
+        "model_year": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "2026"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261216_001",
+      "file": "fact_production_day2_incremental.csv",
+      "rows": 3,
+      "columns": {
+        "batch_id": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "DAY2"
+          ]
+        },
+        "change_timestamp": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "2026-12-16T09:00:00"
+          ]
+        },
+        "operation": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "INSERT",
+            "UPDATE"
+          ]
+        },
+        "production_order_id": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "PO00019",
+            "PO00020",
+            "PO00006"
+          ]
+        },
+        "vin": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "SYNTHCAR000000019",
+            "SYNTHCAR000000020",
+            "SYNTHCAR000000006"
+          ]
+        },
+        "plant_code": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "PL02",
+            "PL01"
+          ]
+        },
+        "completion_date": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "2026-10-22",
+            "2026-10-23",
+            "2026-10-09"
+          ]
+        },
+        "units_produced": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "1"
+          ]
+        },
+        "actual_hours": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "18.2",
+            "17.1",
+            "19.4"
+          ]
+        },
+        "rework_hours": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "0",
+            "1.5"
+          ]
+        },
+        "defect_count": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "0",
+            "1"
+          ]
+        },
+        "primary_defect_code": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "NONE",
+            "PAINT"
+          ]
+        },
+        "first_pass_flag": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "1",
+            "0"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261216_001",
+      "file": "fact_sales_day2_incremental.csv",
+      "rows": 4,
+      "columns": {
+        "batch_id": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "DAY2"
+          ]
+        },
+        "change_timestamp": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "2026-12-16T09:05:00",
+            "2026-12-16T09:10:00",
+            "2026-12-16T09:15:00"
+          ]
+        },
+        "operation": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "INSERT",
+            "UPDATE",
+            "DELETE"
+          ]
+        },
+        "invoice_id": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "INV00014",
+            "INV00015",
+            "INV00005"
+          ]
+        },
+        "invoice_line_no": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "1"
+          ]
+        },
+        "vin": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "SYNTHCAR000000014",
+            "SYNTHCAR000000015",
+            "SYNTHCAR000000005"
+          ]
+        },
+        "dealer_code": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "DL01",
+            "DL02",
+            "DL03"
+          ]
+        },
+        "invoice_date": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "2026-11-01",
+            "2026-11-02",
+            "2026-10-17"
+          ]
+        },
+        "units_sold": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "1"
+          ]
+        },
+        "gross_amount": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "1400000",
+            "1650000",
+            "1350000.0"
+          ]
+        },
+        "discount_amount": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "42000.0",
+            "49500.0",
+            "59000.0"
+          ]
+        },
+        "net_sales_amount": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "1358000.0",
+            "1600500.0",
+            "1291000.0"
+          ]
+        },
+        "currency": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "INR"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261217_001",
+      "file": "fact_production_day3_incremental.csv",
+      "rows": 3,
+      "columns": {
+        "batch_id": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "DAY3"
+          ]
+        },
+        "change_timestamp": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "2026-12-17T09:00:00"
+          ]
+        },
+        "operation": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "UPDATE",
+            "DELETE"
+          ]
+        },
+        "production_order_id": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "PO00020",
+            "PO00012",
+            "PO00018"
+          ]
+        },
+        "vin": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "SYNTHCAR000000020",
+            "SYNTHCAR000000012",
+            "SYNTHCAR000000018"
+          ]
+        },
+        "plant_code": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "PL01"
+          ]
+        },
+        "completion_date": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "2026-10-23",
+            "2026-10-15",
+            "2026-10-21"
+          ]
+        },
+        "units_produced": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "1"
+          ]
+        },
+        "actual_hours": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "18.6",
+            "20.2",
+            "17.9"
+          ]
+        },
+        "rework_hours": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "3.0",
+            "0"
+          ]
+        },
+        "defect_count": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "2",
+            "0"
+          ]
+        },
+        "primary_defect_code": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "PAINT",
+            "NONE"
+          ]
+        },
+        "first_pass_flag": {
+          "nulls": 0,
+          "distinct": 2,
+          "sample": [
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "batch_20261217_001",
+      "file": "fact_sales_day3_incremental.csv",
+      "rows": 4,
+      "columns": {
+        "batch_id": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "DAY3"
+          ]
+        },
+        "change_timestamp": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "2026-12-17T09:05:00",
+            "2026-12-17T09:10:00",
+            "2026-12-17T09:15:00"
+          ]
+        },
+        "operation": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "INSERT",
+            "UPDATE",
+            "DELETE"
+          ]
+        },
+        "invoice_id": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "INV00016",
+            "INV00017",
+            "INV00014"
+          ]
+        },
+        "invoice_line_no": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "1"
+          ]
+        },
+        "vin": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "SYNTHCAR000000016",
+            "SYNTHCAR000000017",
+            "SYNTHCAR000000014"
+          ]
+        },
+        "dealer_code": {
+          "nulls": 0,
+          "distinct": 3,
+          "sample": [
+            "DL03",
+            "DL01",
+            "DL02"
+          ]
+        },
+        "invoice_date": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "2026-11-04",
+            "2026-11-05",
+            "2026-11-01"
+          ]
+        },
+        "units_sold": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "1"
+          ]
+        },
+        "gross_amount": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "1900000",
+            "1450000",
+            "1400000"
+          ]
+        },
+        "discount_amount": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "76000.0",
+            "29000.0",
+            "52000"
+          ]
+        },
+        "net_sales_amount": {
+          "nulls": 0,
+          "distinct": 4,
+          "sample": [
+            "1824000.0",
+            "1421000.0",
+            "1348000"
+          ]
+        },
+        "currency": {
+          "nulls": 0,
+          "distinct": 1,
+          "sample": [
+            "INR"
+          ]
+        }
+      }
+    }
+  ],
+  "findings": {
+    "invalid_vin_count": 0,
+    "vehicle_master_duplicate_vin": 0,
+    "production_duplicate_order_vin_day1": 0,
+    "sales_duplicate_invoice_line_day1": 0,
+    "day1_production_status_counts": {
+      "Completed": 18,
+      "In Progress": 2
+    },
+    "day1_in_progress_orders": [
+      "PO00019",
+      "PO00020"
+    ],
+    "production_vins_not_in_vehicle_master": [],
+    "sales_vins_not_in_vehicle_master": [],
+    "plant_codes_not_in_plant_master": [],
+    "dealer_codes_not_in_dealer_master": [],
+    "model_codes_not_in_catalog": [],
+    "currencies": [
+      "INR"
+    ],
+    "net_sales_mismatch_rows": 0,
+    "negative_quantity_rows": 0,
+    "completion_before_start_rows": 0,
+    "calendar_range": [
+      "2026-10-01",
+      "2026-12-14",
+      75
+    ],
+    "fact_dates_outside_calendar": [],
+    "cdc_operations": {
+      "production_day2": {
+        "INSERT": 2,
+        "UPDATE": 1
+      },
+      "production_day3": {
+        "UPDATE": 2,
+        "DELETE": 1
+      },
+      "sales_day2": {
+        "INSERT": 2,
+        "UPDATE": 1,
+        "DELETE": 1
+      },
+      "sales_day3": {
+        "INSERT": 2,
+        "UPDATE": 1,
+        "DELETE": 1
+      }
+    },
+    "defect_codes_observed": [
+      "NONE",
+      "PAINT"
+    ],
+    "day1_production_has_quality_measures": false,
+    "quality_inspection_json_present": false,
+    "defect_master_present": false,
+    "expected_row_counts": {
+      "gold_production_day1": 18,
+      "gold_production_day2": 20,
+      "gold_production_day3": 19,
+      "gold_sales_day1": 13,
+      "gold_sales_day2": 14,
+      "gold_sales_day3_arithmetic": 15,
+      "gold_sales_day3_per_readme_text": 14
+    },
+    "invoice_before_production_completion": 0,
+    "sold_vins_without_completed_production": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "profiles": {
+    "baseline": {
+      "required": [
+        "vehicle_master",
+        "model_catalog",
+        "plant_master",
+        "dealer_master",
+        "calendar",
+        "production_snapshot",
+        "sales_snapshot"
+      ]
+    },
+    "incremental": {
+      "required": [
+        "production_cdc",
+        "sales_cdc"
+      ]
+    }
+  },
+  "optional": [
+    "quality_inspection",
+    "defect_master"
+  ],
+  "infer_baseline_if_any": [
+    "production_snapshot",
+    "sales_snapshot"
+  ]
+}

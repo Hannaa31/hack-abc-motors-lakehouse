@@ -1,0 +1,5 @@
+model_code,model_name,body_type,engine_type,fuel_type
+SED01,Aster,Sedan,1.5L I4,Petrol
+SUV02,Terra,SUV,2.0L I4,Diesel
+EV003,Volt,Hatchback,Electric Motor,Electric
+SUV04,Nova,SUV,1.5L Hybrid,Hybrid

@@ -1,0 +1,6 @@
+# local development (Python 3.11, Java 17 or 21 needed by Spark)
+pyspark==3.5.4
+pytest>=8
+pandas>=2
+# only needed when talking to S3 from your own machine (Glue already has boto3)
+boto3>=1.34

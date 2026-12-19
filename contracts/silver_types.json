@@ -1,0 +1,168 @@
+{
+  "source_column_types": {
+    "vehicle_master": {
+      "vin": "vin",
+      "model_code": "code",
+      "variant": "title",
+      "engine_type": "str",
+      "fuel_type": "title",
+      "model_year": "int"
+    },
+    "model_catalog": {
+      "model_code": "code",
+      "model_name": "str",
+      "body_type": "str",
+      "engine_type": "str",
+      "fuel_type": "title"
+    },
+    "plant_master": {
+      "plant_code": "code",
+      "plant_name": "str",
+      "city": "str",
+      "state": "str",
+      "country": "str",
+      "capacity": "int"
+    },
+    "dealer_master": {
+      "dealer_code": "code",
+      "dealer_name": "str",
+      "region": "str",
+      "city": "str",
+      "state": "str"
+    },
+    "calendar": {
+      "date_key": "int",
+      "full_date": "date",
+      "day": "int",
+      "month": "int",
+      "quarter": "int",
+      "year": "int",
+      "week": "int",
+      "day_name": "str"
+    },
+    "defect_master": {
+      "defect_code": "code",
+      "defect_category": "str",
+      "severity": "str",
+      "defect_description": "str"
+    },
+    "production_snapshot": {
+      "production_order_id": "code",
+      "vin": "vin",
+      "plant_code": "code",
+      "planned_start": "ts",
+      "planned_completion": "ts",
+      "actual_start": "ts",
+      "actual_completion": "ts",
+      "status": "status",
+      "units_produced": "int",
+      "standard_hours": "dec",
+      "actual_hours": "dec"
+    },
+    "production_cdc": {
+      "change_timestamp": "ts",
+      "operation": "code",
+      "production_order_id": "code",
+      "vin": "vin",
+      "plant_code": "code",
+      "completion_date": "date",
+      "units_produced": "int",
+      "actual_hours": "dec",
+      "rework_hours": "dec",
+      "defect_count": "int",
+      "primary_defect_code": "code",
+      "first_pass_flag": "int",
+      "source_batch_label": "str",
+      "change_sequence": "int"
+    },
+    "sales_snapshot": {
+      "invoice_id": "code",
+      "line_no": "int",
+      "vin": "vin",
+      "dealer_code": "code",
+      "invoice_date": "date",
+      "units_sold": "int",
+      "gross_amount": "dec",
+      "discount_amount": "dec",
+      "net_sales_amount": "dec",
+      "currency": "code"
+    },
+    "sales_cdc": {
+      "change_timestamp": "ts",
+      "operation": "code",
+      "invoice_id": "code",
+      "line_no": "int",
+      "vin": "vin",
+      "dealer_code": "code",
+      "invoice_date": "date",
+      "units_sold": "int",
+      "gross_amount": "dec",
+      "discount_amount": "dec",
+      "net_sales_amount": "dec",
+      "currency": "code",
+      "source_batch_label": "str",
+      "change_sequence": "int"
+    },
+    "quality_inspection": {
+      "inspection_id": "code",
+      "vin": "vin",
+      "production_order_id": "code",
+      "defect_count": "int",
+      "inspection_outcome": "code",
+      "rework_hours": "dec",
+      "inspection_ts": "ts",
+      "defect_code": "code"
+    }
+  },
+  "production_state_columns": {
+    "plant_code": "str",
+    "planned_start": "ts",
+    "planned_completion": "ts",
+    "actual_start": "ts",
+    "actual_completion": "ts",
+    "completion_date": "date",
+    "status": "str",
+    "units_produced": "int",
+    "standard_hours": "dec",
+    "actual_hours": "dec",
+    "rework_hours": "dec",
+    "defect_count": "int",
+    "primary_defect_code": "str",
+    "first_pass_flag": "int"
+  },
+  "production_overlay": {
+    "production_snapshot": [
+      "plant_code",
+      "planned_start",
+      "planned_completion",
+      "actual_start",
+      "actual_completion",
+      "completion_date",
+      "status",
+      "units_produced",
+      "standard_hours",
+      "actual_hours"
+    ],
+    "production_cdc": [
+      "plant_code",
+      "completion_date",
+      "status",
+      "units_produced",
+      "actual_hours",
+      "rework_hours",
+      "defect_count",
+      "primary_defect_code",
+      "first_pass_flag"
+    ]
+  },
+  "sales_state_columns": {
+    "vin": "str",
+    "dealer_code": "str",
+    "invoice_date": "date",
+    "units_sold": "int",
+    "gross_amount": "dec",
+    "discount_amount": "dec",
+    "net_sales_amount": "dec",
+    "currency": "str"
+  }
+}

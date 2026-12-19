@@ -1,0 +1,116 @@
+{
+  "tables": [
+    "dim_date",
+    "dim_vehicle",
+    "dim_plant",
+    "dim_dealer",
+    "dim_defect",
+    "fact_production",
+    "fact_sales"
+  ],
+  "business_keys": {
+    "dim_date": [
+      "date_key"
+    ],
+    "dim_vehicle": [
+      "vin"
+    ],
+    "dim_plant": [
+      "plant_code"
+    ],
+    "dim_dealer": [
+      "dealer_code"
+    ],
+    "dim_defect": [
+      "defect_code"
+    ],
+    "fact_production": [
+      "production_order_id",
+      "vin"
+    ],
+    "fact_sales": [
+      "invoice_id",
+      "line_no"
+    ]
+  },
+  "unknown_key": -1,
+  "no_defect_key": 0,
+  "columns": {
+    "dim_date": [
+      "date_key",
+      "full_date",
+      "day",
+      "month",
+      "quarter",
+      "year",
+      "week",
+      "day_name"
+    ],
+    "dim_vehicle": [
+      "vehicle_key",
+      "vin",
+      "model_code",
+      "model_name",
+      "variant",
+      "engine_type",
+      "fuel_type",
+      "model_year"
+    ],
+    "dim_plant": [
+      "plant_key",
+      "plant_code",
+      "plant_name",
+      "city",
+      "state",
+      "country",
+      "capacity"
+    ],
+    "dim_dealer": [
+      "dealer_key",
+      "dealer_code",
+      "dealer_name",
+      "region",
+      "city",
+      "state"
+    ],
+    "dim_defect": [
+      "defect_key",
+      "defect_code",
+      "defect_category",
+      "severity",
+      "defect_description"
+    ],
+    "fact_production": [
+      "date_key",
+      "vehicle_key",
+      "plant_key",
+      "defect_key",
+      "production_order_id",
+      "vin",
+      "units_produced",
+      "actual_hours",
+      "rework_hours",
+      "defect_count",
+      "first_pass_flag"
+    ],
+    "fact_sales": [
+      "date_key",
+      "vehicle_key",
+      "dealer_key",
+      "invoice_id",
+      "line_no",
+      "vin",
+      "units_sold",
+      "gross_amount",
+      "discount_amount",
+      "net_sales_amount",
+      "currency"
+    ]
+  },
+  "audit_columns": [
+    "etl_batch_id",
+    "etl_loaded_at_utc",
+    "record_origin",
+    "_row_hash"
+  ]
+}

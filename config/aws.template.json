@@ -1,0 +1,12 @@
+{
+  "_comment": "Template only. Real values are passed as Glue job parameters (--root_uri ...). Never commit bucket names, account ids or role ARNs.",
+  "mode": "aws",
+  "root_uri": "s3://<CONFIRMED_BUCKET>/hack/automotive",
+  "landing_uri": "s3://<CONFIRMED_BUCKET>/hack/automotive/landing",
+  "table_format": "iceberg",
+  "catalog_name": "glue_catalog",
+  "db_bronze": "hack_abc_motors_bronze",
+  "db_silver": "hack_abc_motors_silver",
+  "db_gold": "hack_abc_motors_gold",
+  "reporting_currency": "INR"
+}

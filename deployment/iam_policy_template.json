@@ -1,0 +1,33 @@
+{
+  "_comment": "Permissions the EXISTING Glue execution role needs (ask the account admin to attach/verify; this repo never creates IAM). Replace <BUCKET>, <REGION>, <ACCOUNT_ID> with confirmed values.",
+  "Version": "2012-10-17",
+  "Statement": [
+    {"Sid": "S3DataPrefix", "Effect": "Allow",
+     "Action": ["s3:GetObject", "s3:PutObject", "s3:DeleteObject", "s3:AbortMultipartUpload"],
+     "Resource": "arn:aws:s3:::<BUCKET>/hack/automotive/*"},
+    {"Sid": "S3ListPrefix", "Effect": "Allow", "Action": ["s3:ListBucket", "s3:GetBucketLocation"],
+     "Resource": "arn:aws:s3:::<BUCKET>",
+     "Condition": {"StringLike": {"s3:prefix": ["hack/automotive", "hack/automotive/*"]}}},
+    {"Sid": "GlueCatalogHackOnly", "Effect": "Allow",
+     "Action": ["glue:GetDatabase", "glue:GetDatabases", "glue:CreateDatabase", "glue:GetTable", "glue:GetTables", "glue:CreateTable",
+                "glue:UpdateTable", "glue:DeleteTable", "glue:GetPartitions", "glue:BatchGetPartition"],
+     "Resource": ["arn:aws:glue:<REGION>:<ACCOUNT_ID>:catalog",
+                  "arn:aws:glue:<REGION>:<ACCOUNT_ID>:database/hack_abc_motors_*",
+                  "arn:aws:glue:<REGION>:<ACCOUNT_ID>:table/hack_abc_motors_*/*"]},
+    {"Sid": "GlueWorkflowRunProperties", "Effect": "Allow", "Action": ["glue:GetWorkflowRunProperties"],
+     "Resource": "arn:aws:glue:<REGION>:<ACCOUNT_ID>:workflow/hack-abc-motors-workflow"},
+    {"Sid": "CloudWatchLogs", "Effect": "Allow",
+     "Action": ["logs:CreateLogGroup", "logs:CreateLogStream", "logs:PutLogEvents", "logs:DescribeLogStreams"],
+     "Resource": ["arn:aws:logs:<REGION>:<ACCOUNT_ID>:log-group:hack-abc-motors-glue-logs:*", "arn:aws:logs:<REGION>:<ACCOUNT_ID>:log-group:/aws-glue/*"]},
+    {"Sid": "CloudWatchMetrics", "Effect": "Allow", "Action": ["cloudwatch:PutMetricData"], "Resource": "*"}
+  ],
+  "_member_c_deployer_needs": [
+    "glue:CreateJob/UpdateJob/GetJob/StartJobRun/GetJobRun(s) on job/hack-abc-motors-*",
+    "glue:CreateWorkflow/CreateTrigger/StartWorkflowRun/GetWorkflowRun on workflow/trigger hack-abc-motors-*",
+    "glue:CreateDatabase/GetDatabase on database/hack_abc_motors_*",
+    "iam:PassRole on the confirmed Glue role (condition iam:PassedToService = glue.amazonaws.com)",
+    "athena:CreateWorkGroup/StartQueryExecution/GetQueryExecution/GetQueryResults on workgroup/hack-abc-motors-workgroup",
+    "logs:CreateLogGroup/PutRetentionPolicy on hack-abc-motors-glue-logs",
+    "s3:PutObject/GetObject/ListBucket on the hack/automotive/ prefix"
+  ]
+}

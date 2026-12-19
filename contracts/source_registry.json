@@ -1,0 +1,400 @@
+{
+  "vehicle_master": {
+    "pattern": "^vehicle_master.*\\.csv$",
+    "format": "csv",
+    "kind": "reference",
+    "keys": [
+      "vin"
+    ],
+    "mapping": {
+      "vin": [
+        "vin"
+      ],
+      "model_code": [
+        "model_code"
+      ],
+      "variant": [
+        "variant"
+      ],
+      "engine_type": [
+        "engine_type"
+      ],
+      "fuel_type": [
+        "fuel_type"
+      ],
+      "model_year": [
+        "model_year"
+      ]
+    }
+  },
+  "model_catalog": {
+    "pattern": "^model_catalog.*\\.csv$",
+    "format": "csv",
+    "kind": "reference",
+    "keys": [
+      "model_code"
+    ],
+    "mapping": {
+      "model_code": [
+        "model_code"
+      ],
+      "model_name": [
+        "model_name"
+      ],
+      "body_type": [
+        "body_type"
+      ],
+      "engine_type": [
+        "engine_type"
+      ],
+      "fuel_type": [
+        "fuel_type"
+      ]
+    }
+  },
+  "plant_master": {
+    "pattern": "^plant_master.*\\.csv$",
+    "format": "csv",
+    "kind": "reference",
+    "keys": [
+      "plant_code"
+    ],
+    "mapping": {
+      "plant_code": [
+        "plant_code"
+      ],
+      "plant_name": [
+        "plant_name"
+      ],
+      "city": [
+        "city"
+      ],
+      "state": [
+        "state"
+      ],
+      "country": [
+        "country"
+      ],
+      "capacity": [
+        "daily_capacity_units",
+        "capacity"
+      ]
+    }
+  },
+  "dealer_master": {
+    "pattern": "^dealer_master.*\\.csv$",
+    "format": "csv",
+    "kind": "reference",
+    "keys": [
+      "dealer_code"
+    ],
+    "mapping": {
+      "dealer_code": [
+        "dealer_code"
+      ],
+      "dealer_name": [
+        "dealer_name"
+      ],
+      "region": [
+        "region"
+      ],
+      "city": [
+        "city"
+      ],
+      "state": [
+        "state"
+      ]
+    }
+  },
+  "calendar": {
+    "pattern": "^calendar.*\\.csv$",
+    "format": "csv",
+    "kind": "reference",
+    "keys": [
+      "date_key"
+    ],
+    "mapping": {
+      "date_key": [
+        "date_key"
+      ],
+      "full_date": [
+        "full_date"
+      ],
+      "day": [
+        "day"
+      ],
+      "month": [
+        "month"
+      ],
+      "quarter": [
+        "quarter"
+      ],
+      "year": [
+        "year"
+      ],
+      "week": [
+        "week"
+      ],
+      "day_name": [
+        "day_name"
+      ]
+    }
+  },
+  "defect_master": {
+    "pattern": "^defect_master.*\\.csv$",
+    "format": "csv",
+    "kind": "reference",
+    "keys": [
+      "defect_code"
+    ],
+    "mapping": {
+      "defect_code": [
+        "defect_code"
+      ],
+      "defect_category": [
+        "defect_category"
+      ],
+      "severity": [
+        "severity"
+      ],
+      "defect_description": [
+        "defect_description"
+      ]
+    }
+  },
+  "production_snapshot": {
+    "pattern": "^production_orders.*\\.csv$",
+    "format": "csv",
+    "kind": "production",
+    "keys": [
+      "production_order_id",
+      "vin"
+    ],
+    "mapping": {
+      "production_order_id": [
+        "production_order_id"
+      ],
+      "vin": [
+        "vin"
+      ],
+      "plant_code": [
+        "plant_code"
+      ],
+      "planned_start": [
+        "planned_start"
+      ],
+      "planned_completion": [
+        "planned_completion"
+      ],
+      "actual_start": [
+        "actual_start"
+      ],
+      "actual_completion": [
+        "actual_completion"
+      ],
+      "status": [
+        "status"
+      ],
+      "units_produced": [
+        "units_produced"
+      ],
+      "standard_hours": [
+        "standard_hours"
+      ],
+      "actual_hours": [
+        "actual_hours"
+      ]
+    }
+  },
+  "production_cdc": {
+    "pattern": "^fact_production.*\\.csv$",
+    "format": "csv",
+    "kind": "production",
+    "keys": [
+      "production_order_id",
+      "vin"
+    ],
+    "mapping": {
+      "change_timestamp": [
+        "change_timestamp"
+      ],
+      "operation": [
+        "operation"
+      ],
+      "production_order_id": [
+        "production_order_id"
+      ],
+      "vin": [
+        "vin"
+      ],
+      "plant_code": [
+        "plant_code"
+      ],
+      "completion_date": [
+        "completion_date"
+      ],
+      "units_produced": [
+        "units_produced"
+      ],
+      "actual_hours": [
+        "actual_hours"
+      ],
+      "rework_hours": [
+        "rework_hours"
+      ],
+      "defect_count": [
+        "defect_count"
+      ],
+      "primary_defect_code": [
+        "primary_defect_code"
+      ],
+      "first_pass_flag": [
+        "first_pass_flag"
+      ],
+      "source_batch_label": [
+        "batch_id"
+      ],
+      "change_sequence": [
+        "change_sequence",
+        "source_sequence",
+        "sequence_number"
+      ]
+    }
+  },
+  "sales_snapshot": {
+    "pattern": "^dealer_sales.*\\.csv$",
+    "format": "csv",
+    "kind": "sales",
+    "keys": [
+      "invoice_id",
+      "line_no"
+    ],
+    "mapping": {
+      "invoice_id": [
+        "invoice_id"
+      ],
+      "line_no": [
+        "invoice_line_no",
+        "line_no"
+      ],
+      "vin": [
+        "vin"
+      ],
+      "dealer_code": [
+        "dealer_code"
+      ],
+      "invoice_date": [
+        "invoice_date"
+      ],
+      "units_sold": [
+        "quantity",
+        "units_sold"
+      ],
+      "gross_amount": [
+        "gross_sales_amount",
+        "gross_amount"
+      ],
+      "discount_amount": [
+        "discount_amount"
+      ],
+      "net_sales_amount": [
+        "net_sales_amount"
+      ],
+      "currency": [
+        "currency"
+      ]
+    }
+  },
+  "sales_cdc": {
+    "pattern": "^fact_sales.*\\.csv$",
+    "format": "csv",
+    "kind": "sales",
+    "keys": [
+      "invoice_id",
+      "line_no"
+    ],
+    "mapping": {
+      "change_timestamp": [
+        "change_timestamp"
+      ],
+      "operation": [
+        "operation"
+      ],
+      "invoice_id": [
+        "invoice_id"
+      ],
+      "line_no": [
+        "invoice_line_no",
+        "line_no"
+      ],
+      "vin": [
+        "vin"
+      ],
+      "dealer_code": [
+        "dealer_code"
+      ],
+      "invoice_date": [
+        "invoice_date"
+      ],
+      "units_sold": [
+        "units_sold",
+        "quantity"
+      ],
+      "gross_amount": [
+        "gross_amount",
+        "gross_sales_amount"
+      ],
+      "discount_amount": [
+        "discount_amount"
+      ],
+      "net_sales_amount": [
+        "net_sales_amount"
+      ],
+      "currency": [
+        "currency"
+      ],
+      "source_batch_label": [
+        "batch_id"
+      ],
+      "change_sequence": [
+        "change_sequence",
+        "source_sequence",
+        "sequence_number"
+      ]
+    }
+  },
+  "quality_inspection": {
+    "pattern": "^quality_inspection.*\\.json$",
+    "format": "json",
+    "kind": "quality",
+    "keys": [
+      "inspection_id"
+    ],
+    "mapping": {
+      "inspection_id": [
+        "inspection_id"
+      ],
+      "vin": [
+        "vin"
+      ],
+      "production_order_id": [
+        "production_order_id"
+      ],
+      "defect_count": [
+        "defect_count"
+      ],
+      "inspection_outcome": [
+        "inspection_outcome"
+      ],
+      "rework_hours": [
+        "rework_hours"
+      ],
+      "inspection_ts": [
+        "inspection_ts"
+      ],
+      "defect_code": [
+        "defect_code"
+      ]
+    }
+  }
+}

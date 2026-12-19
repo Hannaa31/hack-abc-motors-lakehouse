@@ -1,0 +1,9 @@
+{
+  "mode": "local",
+  "root_uri": "",
+  "landing_uri": "",
+  "table_format": "parquet",
+  "reporting_currency": "INR",
+  "include_synthetic": false,
+  "spark_shuffle_partitions": 4
+}
